@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Redirecting…</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <script>
+    // Replace the value below with your destination URL (example: "https://example.com")
+    const DEST = "https://example.com";
+    // Use replace() so the redirect doesn't leave this page in browser history
+    window.location.replace(DEST);
+  </script>
+</head>
+<body>
+  <p>Redirecting — if nothing happens, <a id="alt" href="https://example.com">click here</a>.</p>
+  <script>document.getElementById('alt').href = DEST;</script>
+</body>
+</html>
